@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product - Tiyimnadali Collections</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .product-detail-section {
+            padding: 60px 0;
+        }
+        .product-detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+        .product-detail-image img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+        }
+        .product-detail-info h1 {
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+        .product-detail-category {
+            color: var(--gray);
+            text-transform: uppercase;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        .product-detail-price {
+            margin: 20px 0;
+        }
+        .product-detail-price .current {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        .product-detail-price .original {
+            font-size: 18px;
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-left: 15px;
+        }
+        .product-detail-desc {
+            margin: 20px 0;
+            line-height: 1.8;
+            color: var(--gray);
+        }
+        .product-detail-options {
+            margin: 30px 0;
+        }
+        .product-detail-options .form-group {
+            margin-bottom: 15px;
+        }
+        .product-detail-options label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .product-detail-options select,
+        .product-detail-options input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .product-detail-options .btn {
+            width: 100%;
+            max-width: 300px;
+        }
+        @media (max-width: 768px) {
+            .product-detail-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+                <div>
+                    <span>🌐 Fast Worldwide Delivery</span>
+                </div>
+                <div>
+                    <a href="https://wa.me/352671108423" style="color: #F68B1F;">
+                        <i class="fab fa-whatsapp"></i> +352 671 108 423
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <a href="index.html" class="logo">Tiyimnadali <span>Collections</span></a>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop All</a></li>
+                        <li><a href="shop.html?category=women">Women</a></li>
+                        <li><a href="shop.html?category=men">Men</a></li>
+                        <li><a href="shop.html?category=accessories">Accessories</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <a href="#"><i class="fas fa-search"></i></a>
+                    <a href="#"><i class="far fa-heart"></i></a>
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <span class="mobile-menu-btn"><i class="fas fa-bars"></i></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Product Details</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="shop.html">Shop</a>
+                <span>/</span>
+                <span>Product</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Detail -->
+    <section class="product-detail-section">
+        <div class="container">
+            <div id="product-detail">
+                <!-- Product will be rendered by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="products" style="background: var(--light-gray);">
+        <div class="container">
+            <div class="section-title">
+                <h2>You May Also Like</h2>
+            </div>
+            <div class="products-grid" id="related-products">
+                <!-- Related products will be rendered by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Tiyimnadali Collections</h3>
+                    <p>Your premier destination for authentic African fashion. We offer premium quality African prints, smocks, dresses, and accessories with worldwide shipping.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop All</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Customer Service</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Return & Exchange</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Size Chart</a></li>
+                        <li><a href="#">Order Tracking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone"></i> +352 671 108 423</li>
+                        <li><i class="fas fa-envelope"></i> info@tiyimnadali.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Ghana</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Tiyimnadali Collections. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Render related products
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const productId = parseInt(urlParams.get('id'));
+            const currentProduct = products.find(p => p.id === productId);
+            
+            if (currentProduct) {
+                const relatedProducts = products
+                    .filter(p => p.category === currentProduct.category && p.id !== productId)
+                    .slice(0, 4);
+                
+                const relatedGrid = document.getElementById('related-products');
+                if (relatedGrid) {
+                    relatedGrid.innerHTML = relatedProducts.map(product => `
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="${product.image}" alt="${product.name}">
+                                ${product.badge ? `<span class="product-badge">${product.badge}</span>` : ''}
+                                <div class="product-actions">
+                                    <button onclick="addToWishlist(${product.id})" title="Add to Wishlist">♥</button>
+                                    <button onclick="viewProduct(${product.id})" title="Quick View">👁</button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <p class="product-category">${product.category}</p>
+                                <h3 class="product-title">${product.name}</h3>
+                                <div class="product-price">
+                                    <span class="current">₵${product.price.toFixed(2)}</span>
+                                    ${product.originalPrice ? `<span class="original">₵${product.originalPrice.toFixed(2)}</span>` : ''}
+                                </div>
+                                <button class="product-btn" onclick="addToCart(${product.id})">Add to Cart</button>
+                            </div>
+                        </div>
+                    `).join('');
+                }
+            }
+        });
+    </script>
+</body>
+</html>
